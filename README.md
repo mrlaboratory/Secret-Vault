@@ -6,7 +6,7 @@
 
 ## চালু করা
 
-`SecretVault.exe` ডাবল ক্লিক করুন। আলাদা কিছু ইনস্টল করতে হবে না। (Exe ফাইলটি এই repo-তে নেই; নিচের `dotnet publish` কমান্ড দিয়ে বানানো যায়।)
+[Releases](https://github.com/mrlaboratory/Secret-Vault/releases/latest) থেকে `SecretVault.exe` নামিয়ে ডাবল ক্লিক করুন। আলাদা কিছু ইনস্টল করতে হবে না। Exe-তে code signing নেই, তাই Windows "unknown publisher" সতর্কতা দেখাতে পারে।
 
 1. **Create your vault**: ভল্ট কোথায় থাকবে সেটা বাছুন, পাসওয়ার্ড দিন।
 2. **Recovery key** দেখালে কাগজে লিখে রাখুন। একবারই দেখানো হয়। এই PC-তে রাখবেন না।
