@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.exe
+.testtmp/
+
+# Never commit a vault
+vault.key*
+index.enc*
+vault.lock
